@@ -47,6 +47,14 @@
     },
     {
       "matchCategories": ["js"],
+      "description": "QCTECH-7100: Postpone TypeScript 7 until typescript-eslint officially supports it",
+      "matchDepNames": [
+        "typescript"
+      ],
+      allowedVersions: "< 7.0.0"
+    },
+    {
+      "matchCategories": ["js"],
       "description": "Don't update if a canary build is currently in use — stay on canary",
       "matchDepNames": [
         "react",
